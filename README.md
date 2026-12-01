@@ -89,9 +89,10 @@ messaging host and the helper extension to bridge WebAuthn calls:
 }
 ```
 
-The module appends to `programs.firefox.nativeMessagingHosts` and adds the
-helper XPI to `programs.firefox.profiles.<name>.extensions.packages` for every
-profile. It only takes effect when `programs.firefox.enable` is set.
+The module adds the native host to `programs.firefox.nativeMessagingHosts` and
+the helper XPI to `programs.firefox.profiles.default.extensions.packages`. It
+only takes effect when `programs.firefox.enable` is set; profiles other than
+`default` need the XPI added by hand.
 
 ## Home Manager: Zen
 
